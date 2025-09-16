@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s01u6qb",
+  "description": "https://scrimba.com/learn-html-and-css-c0p/~020/s0u0jjeh8q/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
